@@ -10,14 +10,16 @@ on stdout, clipped to a box around the sites. The construction and much of the
 code come from CGAL's `multi_delaunay` ipelet demo (see [Attribution](#attribution)).
 I wrote it during my PhD as a companion to
 [OneSteinerTreeProblem](https://github.com/anthonydangelo/OneSteinerTreeProblem):
-the interactive web page that drew 1-Steiner trees could also draw the order-k
+the interactive web page that drew 1-Steiner trees
+([OneSteinerTreeWeb](https://github.com/anthonydangelo/OneSteinerTreeWeb)) could also draw the order-k
 Voronoi diagram of the same sites, so that I could look for relations between
 optimal Steiner points and the order-k Voronoi regions.
 
 ![Six sites with their order-2 Voronoi diagram (green), drawn over the 1-Steiner arrangement and trees](docs/img/okvd-order2-candidate.png)
 
 *Six sites (P1–P6) with their order-2 Voronoi diagram (green) from this program,
-drawn by the web page over the arrangement and trees from OneSteinerTreeProblem.
+drawn by the web page, [OneSteinerTreeWeb](https://github.com/anthonydangelo/OneSteinerTreeWeb), over the arrangement and trees
+from [OneSteinerTreeProblem](https://github.com/anthonydangelo/OneSteinerTreeProblem).
 Made with [GeoGebra®](https://www.geogebra.org) (© GeoGebra GmbH).*
 
 **Version 2.0** came from testing the program against a brute-force computation
@@ -69,7 +71,8 @@ Voronoi structure: for example, where the Steiner point falls relative to the
 order-k regions. Both programs are computationally intensive, so they share a
 lock that lets only one of them compute at a time (see [Usage](#usage)).
 
-The web page is currently offline.
+The web page is available again as [OneSteinerTreeWeb](https://github.com/anthonydangelo/OneSteinerTreeWeb): run it on your own
+computer with the v2.0 releases of this program and [OneSteinerTreeProblem](https://github.com/anthonydangelo/OneSteinerTreeProblem).
 
 **Reference:** Georgakopoulos & Papadimitriou (1987). The 1-Steiner Tree Problem.
 *Journal of Algorithms*, 8(1), 122–130.
@@ -377,8 +380,8 @@ requests (legitimate or not), the program takes a blocking `flock` on
 that OneSteinerTreeProblem uses, so at most one run of either program computes at
 a time; other runs wait, without a message.
 
-The lock can be turned off with `--no-mutex`, so that the caller (e.g., the
-website's server code) manages concurrent runs itself. Stopping a run is possible
+The lock can be turned off with `--no-mutex`, so that the caller (e.g., the `server.py` of
+[OneSteinerTreeWeb](https://github.com/anthonydangelo/OneSteinerTreeWeb)) manages concurrent runs itself. Stopping a run is possible
 either way (with `timeout` or by killing it, which also releases the lock), but a
 caller that takes its own lock before starting the program can do two things the
 program's lock cannot: turn a request away at once when another run is busy,
