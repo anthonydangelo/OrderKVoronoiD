@@ -64,7 +64,7 @@ I wrote this program in 2018, during my PhD, for the same experiments as
 [OneSteinerTreeProblem](https://github.com/anthonydangelo/OneSteinerTreeProblem),
 an implementation of the Georgakopoulos–Papadimitriou 1-Steiner tree algorithm.
 An interactive web page (JavaScript and GeoGebra) let me place sites; the server
-ran OneSteinerTreeProblem and drew the 1-Steiner tree, and could also run this
+ran [OneSteinerTreeProblem](https://github.com/anthonydangelo/OneSteinerTreeProblem) and drew the 1-Steiner tree, and could also run this
 program and draw the order-k Voronoi diagram of the same sites, as in the picture
 above. The aim was to analyze optimal Steiner points in the context of the
 Voronoi structure: for example, where the Steiner point falls relative to the
