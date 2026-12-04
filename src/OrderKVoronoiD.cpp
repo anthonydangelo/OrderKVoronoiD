@@ -6,7 +6,7 @@
 //                                  a JSON object of the order-k Voronoi
 //                                  diagram clipped by a bounding box;
 //                                  2026: exact rationals, fixes and tests,
-//                                  with help from an AI assistant; see the
+//                                  with help from AI assistants; see the
 //                                  README's Acknowledgements)
 // Version     : 2.0 (see the git tags)
 // Copyright   : From the CGAL demos:
